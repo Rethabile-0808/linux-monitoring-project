@@ -30,7 +30,17 @@ The output is saved into log files for monitoring and troubleshooting practice.
 - ping
 - chmod
 
----
+## Automation
+
+This project uses cron jobs to automate system monitoring.
+
+### Scheduled Task
+- Runs every 6 hours
+- Automatically updates the system report log file
+
+### Cron Command
+```bash
+0 */6 * * * /home/rethabilethwala/linux-learning/practice/system_check.sh > /home/rethabilethwala/linux-learning/logs/report.txt---
 
 ## Project Structure
 
